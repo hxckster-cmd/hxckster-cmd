@@ -5,21 +5,21 @@
 
 <!-- Animated Terminal Typing Intro -->
 <div align="center">
-  <a href="https://github.com/Hxckster">
+  <a href="https://github.com/hxckster-cmd">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=E5383B&center=true&vCenter=true&multiline=true&repeat=true&width=740&height=85&lines=root%40hxckster%3A~%24+cat+manifesto.txt;Full-Stack+Tinkerer+%7C+Linux+Enjoyer+%7C+Packet+Wizard;Turning+caffeine+%26+3+AM+ideas+into+shipping+code" alt="Typing SVG" />
   </a>
 </div>
 
 <!-- GitHub-Native Telemetry & Playful Status Badges -->
 <div align="center">
-  <a href="https://github.com/Hxckster?tab=followers">
-    <img src="https://img.shields.io/github/followers/Hxckster?label=Followers&style=for-the-badge&color=660708&labelColor=09090b&logo=github&logoColor=e0aaff" alt="Followers" />
+  <a href="https://github.com/hxckster-cmd?tab=followers">
+    <img src="https://img.shields.io/github/followers/hxckster-cmd?label=Followers&style=for-the-badge&color=660708&labelColor=09090b&logo=github&logoColor=e0aaff" alt="Followers" />
   </a>
-  <a href="https://github.com/Hxckster?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Hxckster?label=Stars&style=for-the-badge&color=3c096c&labelColor=09090b&logo=sparkles&logoColor=ffccd5" alt="Stars" />
+  <a href="https://github.com/hxckster-cmd?tab=repositories">
+    <img src="https://img.shields.io/github/stars/hxckster-cmd?label=Stars&style=for-the-badge&color=3c096c&labelColor=09090b&logo=sparkles&logoColor=ffccd5" alt="Stars" />
   </a>
-  <a href="https://github.com/Hxckster">
-    <img src="https://komarev.com/ghpvc/?username=Hxckster&label=Profile%20Views&color=660708&labelColor=09090b&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/hxckster-cmd">
+    <img src="https://komarev.com/ghpvc/?username=hxckster-cmd&label=Profile%20Views&color=660708&labelColor=09090b&style=for-the-badge" alt="Profile Views" />
   </a>
   <img src="https://img.shields.io/badge/Vibe-Breaking%20Localhost-240046?style=for-the-badge&labelColor=09090b&logo=linux&logoColor=e5383b" alt="Vibe" />
 </div>
